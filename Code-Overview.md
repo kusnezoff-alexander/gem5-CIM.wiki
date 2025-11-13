@@ -1,0 +1,2 @@
+- `DRAMInterface::doBurstAccess()`: contains micro-programs (mapping of RowOps to AP/AAPs) - issues the commands to the banks
+- `AbstractMemory::access()`: performs the actual CIM (eg `*dest++ = *src1++ | *src2++;` for ROWOR)
