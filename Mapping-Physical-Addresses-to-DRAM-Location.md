@@ -20,6 +20,11 @@ physically contiguous set of DRAM mats" [1] Chap4.2
 
 - [ ] how are address split across contiguous mats?
 
+## Limitations
+
+- we currently onlu support single-channel configurations
+   - [ ] TODO: check gem5's support for multiple channels (`pseudo_channel` variable seems sus: always=0 in `DRAMInterface::decodePacket()`?)
+
 ## TODOs
 
 Look into cacti, which does include simulation at subarray/mat-level (?)
