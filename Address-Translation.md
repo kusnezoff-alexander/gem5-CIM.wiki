@@ -17,6 +17,8 @@ Some info about common parameters for the number of rows/columns of mats can be 
 > (e.g., 32–128) smaller 2D arrays of 512–1024 DRAM rows and
 > 512–1024 columns, called DRAM mats [109, 112, 197, 203]."
 
+
+
 - [ ] how are address split across contiguous mats?
 
 ## TODOs
