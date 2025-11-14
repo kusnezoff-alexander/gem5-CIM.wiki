@@ -24,6 +24,7 @@ physically contiguous set of DRAM mats" [1] Chap4.2
 
 - we currently onlu support single-channel configurations
    - [ ] TODO: check gem5's support for multiple channels (`pseudo_channel` variable seems sus: always=0 in `DRAMInterface::decodePacket()`?)
+- gem5 seems to not model modules - so we'll restrict ourselves to a single DRAM Module for now
 
 ## TODOs
 
