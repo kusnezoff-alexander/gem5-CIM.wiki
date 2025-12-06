@@ -1,3 +1,3 @@
 - `DRAMInterface::doBurstAccess()`: contains micro-programs (mapping of RowOps to AP/AAPs) - issues the commands to the banks
 - `AbstractMemory::access()`: performs the actual CIM (eg `*dest++ = *src1++ | *src2++;` for ROWOR)
-- `DRAMInterface::decodePacket()`: where the DRAM Memory Controller maps physical address to appropriate rank/bank (and with our extension also to the mats)
+- `DRAMInterface::decodePacket()` (Address Decoder): where the DRAM Memory Controller maps physical address to appropriate rank/bank (and with our extension also to the mats)
